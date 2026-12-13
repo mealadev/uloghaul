@@ -1,0 +1,7 @@
+build/
+logs/
+data/
+*.db
+*.db-wal
+*.db-shm
+*.part
